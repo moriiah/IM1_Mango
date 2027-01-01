@@ -283,14 +283,34 @@ nav a.active {
 
 .about-intro {
     font-size: 18px;
-    margin: 0 0 25px;
+    margin: 0 0 20px;
     color: #514536;
+}
+
+.about-images {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto 20px;
+}
+
+.about-image,
+.horse-image {
+    width: 50%;
+    min-width: 0;
+    height: 220px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(70, 45, 15, 0.12);
 }
 
 .about-textbox {
     max-width: 760px;
-    margin: 0 auto 22px;
-    padding: 18px 28px;
+    margin: 0 auto 15px;
+    padding: 15px 28px;
     background-color: #fff0d2;
     border-radius: 15px;
     text-align: left;
@@ -299,7 +319,7 @@ nav a.active {
 
 .about-textbox h3 {
     font-size: 23px;
-    margin: 0 0 12px;
+    margin: 0 0 8px;
 }
 
 .about-textbox p {
@@ -307,23 +327,12 @@ nav a.active {
     margin: 0;
 }
 
-.about-image {
-    display: block;
-    width: 100%;
-    max-width: 760px;
-    height: 420px;
-    object-fit: cover;
-    object-position: center 40%;
-    border-radius: 15px;
-    margin: 22px auto;
-    box-shadow: 0 4px 12px rgba(70, 45, 15, 0.12);
-}
-
 .about-ending {
     font-size: 18px;
     font-weight: bold;
-    margin: 20px 0 15px;
+    margin: 15px 0;
 }
+
 
 
 
@@ -409,5 +418,15 @@ footer a {
     .mango-ending {
         font-size: 18px;
         margin: 35px 0;
+    }
+    .about-images {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-image,
+    .horse-image {
+        width: 100%;
+        height: auto;
     }
 }
