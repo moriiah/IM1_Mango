@@ -58,6 +58,12 @@ nav a.active {
     padding: 20px 20px 10px;
 }
 
+.home-page h2 {
+    font-size: 32px;
+    margin: 10px 0 12px;
+    transform: translateY(-12px);
+}
+
 .hero-image {
     width: 100%;
     max-width: 750px;
@@ -66,12 +72,7 @@ nav a.active {
 }
 
 .welcome {
-    margin-top: 30px;
-}
-
-.welcome h2 {
-    font-size: 28px;
-    margin-bottom: 20px;
+    margin-top: 15px;
 }
 
 .welcome p {
@@ -97,20 +98,20 @@ nav a.active {
 /* CONTACT PAGE */
 
 .contact-main {
-    max-width: 950px;
+    max-width: 760px;
     width: 90%;
-    margin: 10px auto 15px;
+    margin: 15px auto 15px;
     text-align: center;
 }
 
 .contact-main h2 {
     font-size: 32px;
-    margin-bottom: 8px;
+    margin: 10px 0 12px;
 }
 
 .contact-intro {
-    margin-bottom: 15px;
-    font-size: 16px;
+    margin: 0 0 25px;
+    font-size: 18px;
     color: #3b2418;
 }
 
@@ -119,6 +120,7 @@ nav a.active {
     padding: 18px;
     border-radius: 12px;
     text-align: left;
+    margin-bottom: 22px;
 }
 
 .form-row {
@@ -257,7 +259,6 @@ nav a.active {
 .mango-surf {
     width: 50%;
 }
-}
 
 .mango-ending {
     font-size: 18px;
@@ -283,9 +284,12 @@ nav a.active {
 
 .about-intro {
     font-size: 18px;
-    margin: 0 0 20px;
-    color: #514536;
+    margin: 0 0 25px;
+    padding-bottom: 10px;
+    color: #3b2418;
 }
+
+/* ABOUT IMAGES */
 
 .about-images {
     display: flex;
@@ -293,24 +297,24 @@ nav a.active {
     gap: 25px;
     width: 100%;
     max-width: 760px;
-    margin: 0 auto 20px;
+    margin: 22px auto;
 }
 
-.about-image,
-.horse-image {
-    width: 50%;
+.about-images img {
+    flex: 1;
     min-width: 0;
-    height: 220px;
+    aspect-ratio: 3 / 2;
     object-fit: cover;
-    object-position: center;
     border-radius: 15px;
     box-shadow: 0 4px 12px rgba(70, 45, 15, 0.12);
 }
 
+/* ABOUT TEXT */
+
 .about-textbox {
     max-width: 760px;
-    margin: 0 auto 15px;
-    padding: 15px 28px;
+    margin: 0 auto 22px;
+    padding: 18px 28px;
     background-color: #fff0d2;
     border-radius: 15px;
     text-align: left;
@@ -319,7 +323,7 @@ nav a.active {
 
 .about-textbox h3 {
     font-size: 23px;
-    margin: 0 0 8px;
+    margin: 0 0 12px;
 }
 
 .about-textbox p {
@@ -330,7 +334,70 @@ nav a.active {
 .about-ending {
     font-size: 18px;
     font-weight: bold;
-    margin: 15px 0;
+    margin: 20px 0 15px;
+}
+
+
+
+/* IMPRESSUM PAGE */
+
+.impressum-main {
+    max-width: 760px;
+    width: 90%;
+    margin: 15px auto 30px;
+    text-align: center;
+}
+
+.impressum-main h2 {
+    font-size: 32px;
+    margin: 10px 0 12px;
+}
+
+.impressum-intro {
+    font-size: 18px;
+    margin: 0 0 25px;
+    padding-bottom: 10px;
+    color: #3b2418;
+}
+
+.impressum-box {
+    background-color: #fff0d2;
+    padding: 25px 28px;
+    border-radius: 15px;
+    text-align: left;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.impressum-section {
+    margin-bottom: 25px;
+}
+
+.impressum-section:last-child {
+    margin-bottom: 0;
+}
+
+.impressum-section h3 {
+    font-size: 20px;
+    margin: 0 0 8px;
+}
+
+.impressum-section p {
+    font-size: 15px;
+    margin: 0 0 12px;
+}
+
+.impressum-section p:last-child {
+    margin-bottom: 0;
+}
+
+.impressum-section a {
+    color: #b96505;
+    text-decoration: none;
+}
+
+.impressum-section a:hover {
+    text-decoration: underline;
 }
 
 
@@ -419,14 +486,30 @@ footer a {
         font-size: 18px;
         margin: 35px 0;
     }
-    .about-images {
-        flex-direction: column;
-        align-items: center;
+
+    .about-page {
+        width: 90%;
+        margin: 30px auto;
     }
 
-    .about-image,
-    .horse-image {
+    .about-images {
+        flex-direction: column;
+        gap: 22px;
+        margin: 22px auto;
+    }
+
+    .about-images img {
         width: 100%;
-        height: auto;
+        max-width: 420px;
+        flex: none;
+    }
+
+    .about-textbox {
+        padding: 22px;
+        margin-bottom: 30px;
+    }
+
+    .about-textbox h3 {
+        font-size: 22px;
     }
 }
