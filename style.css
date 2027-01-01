@@ -9,14 +9,18 @@ body {
     margin: 0;
     font-family: Arial, sans-serif;
     background-color: #ffe4b5;
-    color: #17130f;
+    color: #3B2418;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
 
+main {
+    flex: 1;
+}
 
-/* HEADER */
+
+/* HEADER & NAVIGATION */
 
 header {
     display: flex;
@@ -36,7 +40,7 @@ nav {
 }
 
 nav a {
-    color: #17130f;
+    color: #3B2418;
     text-decoration: none;
     font-size: 16px;
 }
@@ -47,23 +51,16 @@ nav a.active {
 }
 
 
-/* MAIN */
-
-main {
-    flex: 1;
-}
-
-
 /* HOME PAGE */
 
 .home-page {
     text-align: center;
-    padding: 55px 20px 10px;
+    padding: 20px 20px 10px;
 }
 
 .hero-image {
     width: 100%;
-    max-width: 1010px;
+    max-width: 750px;
     height: auto;
     border-radius: 15px;
 }
@@ -96,75 +93,238 @@ main {
 }
 
 
+
 /* CONTACT PAGE */
 
-.contact-page {
-    max-width: 650px;
+.contact-main {
+    max-width: 950px;
     width: 90%;
-    margin: 50px auto;
+    margin: 10px auto 15px;
     text-align: center;
 }
 
-.contact-page h2 {
+.contact-main h2 {
     font-size: 32px;
-    margin-bottom: 10px;
+    margin-bottom: 8px;
 }
 
-.contact-page p {
-    margin-bottom: 35px;
-    color: #665b4c;
+.contact-intro {
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #3b2418;
 }
 
 .contact-form {
+    background-color: #fff0d2;
+    padding: 18px;
+    border-radius: 12px;
     text-align: left;
 }
 
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
 .form-group {
-    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    margin-bottom: 12px;
 }
 
 .form-group label {
-    display: block;
-    margin-bottom: 8px;
+    margin-bottom: 5px;
     font-weight: bold;
 }
 
 .form-group input,
 .form-group textarea {
     width: 100%;
-    padding: 13px;
-    border: 1px solid #d5b98f;
+    padding: 9px;
+    border: 1px solid #d9b98c;
     border-radius: 5px;
-    background-color: #fff8e9;
+    background-color: white;
     font-family: Arial, sans-serif;
-    font-size: 15px;
+    font-size: 14px;
 }
 
 .form-group textarea {
     resize: vertical;
 }
 
-.agb {
+.checkbox-group {
     display: flex;
     align-items: center;
     gap: 8px;
-    margin-bottom: 20px;
+    margin-bottom: 14px;
     font-size: 14px;
 }
 
 .contact-button {
-    background-color: #c77c43;
+    background-color: #d97808;
     color: white;
     border: none;
     padding: 13px 25px;
     border-radius: 5px;
-    cursor: pointer;
     font-size: 15px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
 }
 
 .contact-button:hover {
-    background-color: #a96330;
+    background-color: #b96505;
 }
+
+
+
+
+/* FRUIT PAGE */
+
+.fruit-page {
+    max-width: 1100px;
+    width: 90%;
+    margin: 15px auto 0;
+    text-align: center;
+}
+
+.fruit-intro {
+    margin-bottom: 25px;
+}
+
+.fruit-page h2 {
+    font-size: 32px;
+    margin: 10px 0 12px;
+}
+
+.mango-intro {
+    font-size: 18px;
+    margin: 0 0 25px;
+    padding-bottom: 10px;
+    color: #3b2418;
+}
+
+.mango-content {
+    max-width: 760px;
+    margin: 0 auto 22px;
+    padding: 18px 28px;
+    background-color: #fff0d2;
+    border-radius: 15px;
+    text-align: left;
+    line-height: 1.6;
+}
+
+.mango-content h3 {
+    font-size: 23px;
+    margin: 0 0 12px;
+}
+
+.mango-content p {
+    font-size: 15px;
+    margin: 0 0 10px;
+}
+
+.mango-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* MANGO IMAGES */
+
+.mango-images {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    width: 100%;
+    max-width: 760px;
+    margin: 22px auto;
+}
+
+.mango-hammok,
+.mango-surf {
+    flex: 1;
+    min-width: 0;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(70, 45, 15, 0.12);
+}
+
+.mango-hammok {
+    width: 50%;
+}
+
+.mango-surf {
+    width: 50%;
+}
+}
+
+.mango-ending {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 20px 0 15px;
+}
+
+
+
+/* ABOUT ME PAGE */
+
+.about-page {
+    max-width: 1100px;
+    width: 90%;
+    margin: 15px auto 0;
+    text-align: center;
+}
+
+.about-page h2 {
+    font-size: 32px;
+    margin: 10px 0 12px;
+}
+
+.about-intro {
+    font-size: 18px;
+    margin: 0 0 25px;
+    color: #514536;
+}
+
+.about-textbox {
+    max-width: 760px;
+    margin: 0 auto 22px;
+    padding: 18px 28px;
+    background-color: #fff0d2;
+    border-radius: 15px;
+    text-align: left;
+    line-height: 1.6;
+}
+
+.about-textbox h3 {
+    font-size: 23px;
+    margin: 0 0 12px;
+}
+
+.about-textbox p {
+    font-size: 15px;
+    margin: 0;
+}
+
+.about-image {
+    display: block;
+    width: 100%;
+    max-width: 760px;
+    height: 420px;
+    object-fit: cover;
+    object-position: center 40%;
+    border-radius: 15px;
+    margin: 22px auto;
+    box-shadow: 0 4px 12px rgba(70, 45, 15, 0.12);
+}
+
+.about-ending {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 20px 0 15px;
+}
+
 
 
 /* FOOTER */
@@ -176,15 +336,25 @@ footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    margin-top: auto;
 }
 
 .dark-mode-button {
     background-color: #315d49;
     color: white;
-    border: none;
+    border-radius: 6px;
     padding: 12px 20px;
     cursor: pointer;
     font-size: 11px;
+}
+
+.dark-mode-button:hover {
+    background-color: #244536;
+}
+
+.dark-mode-button:focus {
+    outline: none;
+    box-shadow: none;
 }
 
 footer a {
@@ -198,130 +368,46 @@ footer a {
 
 @media (max-width: 700px) {
 
-    header {
-        flex-direction: column;
-        gap: 25px;
+    .fruit-page {
+        width: 90%;
+        margin: 30px auto;
     }
 
-    nav {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 18px;
+    .fruit-intro {
+        margin-bottom: 35px;
     }
 
-    header h1 {
-        font-size: 25px;
+    .fruit-page h2 {
+        font-size: 29px;
     }
 
-    .home-page {
-        padding-top: 30px;
+    .mango-intro {
+        font-size: 18px;
     }
 
-    .welcome h2 {
-        font-size: 23px;
-    }
-
-    .contact-page {
-        margin-top: 30px;
-    }
-
-}
-
-/* CONTACT PAGE */
-
-.contact-main {
-    max-width: 650px;
-    margin: 70px auto 100px;
-    padding: 0 25px;
-    text-align: center;
-}
-
-.contact-main h2 {
-    font-size: 32px;
-    margin-bottom: 12px;
-    color: #222;
-}
-
-.contact-intro {
-    margin-bottom: 35px;
-    font-size: 16px;
-    color: #514536;
-}
-
-.contact-form {
-    background-color: #fff0d2;
-    padding: 35px;
-    border-radius: 12px;
-    text-align: left;
-}
-
-.form-row {
-    display: flex;
-    gap: 20px;
-}
-
-.form-group {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-    margin-bottom: 20px;
-}
-
-.form-group label {
-    margin-bottom: 8px;
-    font-weight: bold;
-}
-
-.form-group input,
-.form-group textarea {
-    padding: 12px;
-    border: 1px solid #d9b98c;
-    border-radius: 5px;
-    background-color: white;
-    font-family: Arial, sans-serif;
-    font-size: 14px;
-    box-sizing: border-box;
-    width: 100%;
-}
-
-.form-group textarea {
-    resize: vertical;
-}
-
-.checkbox-group {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin-bottom: 22px;
-    font-size: 14px;
-}
-
-.contact-button {
-    background-color: #d97808;
-    color: white;
-    border: none;
-    padding: 13px 25px;
-    border-radius: 5px;
-    font-size: 15px;
-    cursor: pointer;
-}
-
-.contact-button:hover {
-    background-color: #b96505;
-}
-
-/* Mobile */
-@media (max-width: 600px) {
-    .form-row {
-        flex-direction: column;
-        gap: 0;
-    }
-
-    .contact-form {
+    .mango-content {
         padding: 22px;
+        margin-bottom: 30px;
     }
 
-    .contact-main {
-        margin-top: 40px;
+    .mango-content h3 {
+        font-size: 22px;
+    }
+
+    .mango-images {
+        flex-direction: column;
+        gap: 22px;
+        margin: 30px auto;
+    }
+
+    .mango-images img {
+        width: 100%;
+        max-width: 420px;
+        flex: none;
+    }
+
+    .mango-ending {
+        font-size: 18px;
+        margin: 35px 0;
     }
 }
